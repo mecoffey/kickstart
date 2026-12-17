@@ -1,3 +1,13 @@
+# Coffey Kickstart
+
+This is my personalized Neovim kickstart repo. 
+
+I have added Rust modules and personalization preferences. 
+
+Please note this is not an official build but a personal one. See the links below for the official repo.
+
+
+
 # kickstart.nvim
 
 ## Introduction
